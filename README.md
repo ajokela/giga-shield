@@ -1,5 +1,7 @@
 # Arduino Giga R1 WiFi Shield - Driven Level Shifter Redesign
 
+> **Do not build this board.** The level shifter pinout is wrong in every version here, from v0.2 to v0.6. On a real SN74LVC8T245PW, pins 23 and 24 are both VCCB. This board puts 3.3 V on one and 5 V on the other, so plugging it in ties the Arduino's two supplies together and could damage it. None of the level shifters would work either. The files are here for reference only. The right pinout is in [TI's data sheet](https://www.ti.com/lit/ds/symlink/sn74lvc8t245.pdf).
+
 ## Overview
 
 This is a redesigned shield/daughter board for the **Arduino Giga R1 WiFi** that replaces the original TXB0108PW auto-sensing bidirectional level translators with **SN74LVC8T245PW** driven (direction-controlled) level shifters.
